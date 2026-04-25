@@ -1,10 +1,6 @@
 # Mathematical_Models_of_Physical_Processes_in_Nuclear_Power_Plants
 Mathematical modeling project for nuclear reactor physics, including neutron multiplication analysis, reactor cell composition studies, field reconstruction, least squares approximation, and Excel-based experimental calculations.
 
-# Nuclear_Reactor_Modeling
-
-Mathematical modeling project for nuclear reactor physics and nuclear power plant processes.
-
 This repository contains laboratory and seminar works focused on neutron multiplication analysis, reactor cell composition studies, field reconstruction, and numerical processing of reactor measurement data.
 
 ## Project Topics
